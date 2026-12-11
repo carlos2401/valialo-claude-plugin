@@ -24,5 +24,5 @@ Si el agente quiere mandar un solo inmueble que él publicó, usa `valialo_ficha
 
 ## Lo que Valialo no hace aquí
 
-- Valialo no le escribe al cliente del agente. Entrega el enlace para que el agente lo mande por su canal.
+- Valialo entrega el enlace y el agente se lo manda a su cliente por su canal.
 - La página no muestra los datos de contacto de los colegas que publicaron los inmuebles.

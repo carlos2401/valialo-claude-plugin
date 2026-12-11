@@ -14,7 +14,7 @@ Valialo busca entre los inmuebles publicados en siete países y trae opciones nu
    - `pais` (PE, MX, CO, CL, AR, EC o PA) y `distritos`, como los dice el usuario.
    - `precio_min`, `precio_max` y `moneda` (dólares si no la dice).
    - `dormitorios_min`, `banos_min`, `cocheras_min`, `area_min`, `area_max`.
-   - `preferencias` para lo que quiere de preferencia, como «con terraza». No filtra: sube esas opciones en el orden.
+   - `preferencias` para lo que quiere de preferencia, como «con terraza». Valialo pone primero las opciones que lo cumplen y mantiene las demás.
    - `cliente` con el nombre del cliente, si el usuario es agente inmobiliario y lo dijo.
    - `pedido` con las palabras del usuario, solo como nota.
 2. Si el usuario la pidió, llámala de una vez, sin consultar el saldo ni pedir confirmación.

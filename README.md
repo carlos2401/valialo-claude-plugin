@@ -38,4 +38,4 @@ Valialo es un producto de Valia USA Corp. Más información y contacto: https://
 
 ## In English
 
-Valialo is a property assistant for Latin America. This plugin teaches Claude to use the Valialo connector (`https://valialo.com/mcp`) to get the market price of a property, search listings for sale and rent, send a branded page of options to a client, ask the listing agent a question over WhatsApp and review past tasks. It covers Argentina, Chile, Colombia, Ecuador, Mexico, Panama and Peru and works in Spanish. The plugin contains only text skills and the connector address, with no scripts or hooks.
+Valialo is an AI agent for real estate agencies and agents in Latin America. This plugin teaches Claude to use the Valialo connector (`https://valialo.com/mcp`) to get the market price of a property, search listings for sale and rent, send a branded page of options to a client, ask the listing agent a question over WhatsApp and review past tasks. It covers Argentina, Chile, Colombia, Ecuador, Mexico, Panama and Peru and works in Spanish. The plugin contains only text skills and the connector address, with no scripts or hooks.
