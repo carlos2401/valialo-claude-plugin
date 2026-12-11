@@ -17,4 +17,4 @@ Valialo guarda cada tarea con su estado, su entrega y su recibo, en todos los ca
 
 - Muestra cada tarea con su estado y su enlace, tal cual los entrega Valialo.
 - Si una tarea terminó, muestra su entrega y su recibo.
-- No des montos de memoria. Los planes están en https://valialo.com/precios.
+- No des montos de memoria. Usa los que entrega Valialo en cada tarea y en `valialo_saldo`.
