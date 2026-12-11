@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "valialo": {
+      "type": "http",
+      "url": "https://valialo.com/mcp"
+    }
+  }
+}

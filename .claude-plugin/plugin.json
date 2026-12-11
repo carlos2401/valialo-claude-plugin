@@ -1,0 +1,11 @@
+{
+  "name": "valialo",
+  "displayName": "Valialo",
+  "version": "1.0.0",
+  "description": "Las tareas de cada inmueble desde Claude: precio de mercado, búsqueda para tu cliente, opciones con tu marca y consultas al colega, en Argentina, Chile, Colombia, Ecuador, México, Panamá y Perú.",
+  "author": { "name": "Valia USA Corp", "url": "https://valialo.com" },
+  "homepage": "https://valialo.com/mcp",
+  "repository": "https://github.com/carlos2401/valialo-claude-plugin",
+  "license": "MIT",
+  "keywords": ["inmobiliaria", "agente inmobiliario", "precio de mercado", "inmuebles", "departamento", "casa", "alquiler", "venta", "real estate", "Latinoamérica"]
+}
